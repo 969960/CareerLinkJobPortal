@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<element>
+<web-app xmlns:xsi="http://www.w3.org/2001/xmlSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:xsi:schemaLocation="{namespace} {location}">
+<display-name>simaple_login</display-name>
+<servlet>
+<servlet-name>abc</servlet-name>
+<servlet-class>LoginCheck</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>abc</servlet-name>
+<url-pattern>/LoginCheck</url-pattern>
+</servlet-mapping>
+</web-app>
+</element>
