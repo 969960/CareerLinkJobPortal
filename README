@@ -1,0 +1,76 @@
+🔗 CareerLink – Career & Job Management System
+
+📌 Project Description
+
+CareerLink is a Java-based web application developed using Servlets, JSP, and JDBC to manage career and job-related information.
+The application performs CRUD operations (Create, Read, Update, Delete) on job or candidate data stored in a relational database.
+The project follows the MVC architecture, where:
+Servlets act as Controllers
+JSP handles the View layer
+JDBC is used for database connectivity
+
+🚀 Features
+
+User/Admin authentication and authorization
+Add new job / career details
+View all records
+Update existing information
+Delete records
+Simple JSP-based UI
+MVC-based structure
+
+
+🛠️ Technologies Used
+Java
+Servlet
+JSP
+JDBC
+MySQL
+Apache Tomcat
+HTML / CSS / bootstrap /JvaScript
+
+🗂️ Project Structure
+src/
+ ├── controller (Servlets)
+ ├── dao (JDBC logic)
+ ├── model (POJO classes)
+ └── webapp
+      ├── jsp
+      └── WEB-INF
+
+⚙️ How to Run the Project
+Prerequisites
+Java JDK 8+
+Apache Tomcat 9+
+MySQL8
+Eclipse IDE (Dynamic Web Project)
+Steps to Run
+Clone the repository
+git clone https://github.com/your-username/careerlink.git
+
+
+Import project into Eclipse
+File → Import → Existing Projects into Workspace
+Configure MySQL Database
+CREATE DATABASE careerlink_db;
+Update database credentials in JDBC connection file
+String url = "jdbc:mysql://localhost:3306/careerlink_db";
+String username = "root";
+String password = "yourpassword";
+Deploy project on Apache Tomcat
+Open browser
+http://localhost:8080/careerlink
+
+🎯 Purpose of the Project
+CareerLink is created to:
+Understand Servlet and JSP fundamentals
+Practice JDBC database connectivity
+Implement CRUD operations
+User authentication and authorization
+
+
+🔮 Future Enhancements
+Search and filter functionality
+Pagination
+REST API integration
+Migration to Spring Boot
